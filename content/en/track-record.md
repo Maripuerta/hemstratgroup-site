@@ -60,6 +60,7 @@ sections:
     items:
       - outlet: The Guardian
         title: "“Their last hope”: can a political challenger in Venezuela pull the country out of chaos?"
+        link: https://www.theguardian.com/world/2023/oct/21/venezuela-oppostion-election-2024-nicolas-maduro-maria-corina-machado
         person: Maria Puerta Riera
       - outlet: Financial Times
         title: The surprising resurgence of Republicans in Miami
