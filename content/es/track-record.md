@@ -1,7 +1,7 @@
 ---
 title: Trayectoria
 kicker: Trabajo seleccionado
-lede: Experiencia en asesoría, investigación arbitrada y análisis público de nuestra directora y nuestros investigadores asociados.
+lede: Experiencia en asesoría, investigación arbitrada y análisis público de nuestra directora y nuestras investigadoras asociadas.
 sections:
   - title: Experiencia en asesoría y consultoría
     kind: records

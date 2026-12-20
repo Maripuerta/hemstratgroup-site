@@ -46,7 +46,7 @@ sections:
         text: Asesoría a la medida para empresas y gobiernos que operan en los entornos políticos y económicos de la región.
 
   - title: Nuestra trayectoria, en breve
-    intro: Nuestra directora y nuestros investigadores asociados suman años de investigación arbitrada, asesoría y análisis público.
+    intro: Nuestra directora y nuestras investigadoras asociadas suman años de investigación arbitrada, asesoría y análisis público.
     link: /es/track-record/
     link_label: Ver nuestra trayectoria
     columns: 3
@@ -61,8 +61,8 @@ sections:
         icon: data
         text: Comentarios para *The Guardian*, el *Financial Times* y medios latinoamericanos, y monitores públicos del retroceso democrático.
 
-  - title: Dirección e investigadores asociados
-    intro: Dirigido por la Dra. Maria Puerta Riera, el Grupo trabaja con una red de académicos independientes según la experticia que requiera cada proyecto.
+  - title: Dirección e investigadoras asociadas
+    intro: Dirigido por la Dra. Maria Puerta Riera, el Grupo trabaja con una red de académicas independientes según la experticia que requiera cada proyecto.
     kind: team
     short: true
     link: /es/about/

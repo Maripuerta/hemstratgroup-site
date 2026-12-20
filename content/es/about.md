@@ -39,8 +39,8 @@ sections:
         icon: briefcase
         list: [Medios de comunicación, Empresas multinacionales, Gobiernos y organismos internacionales, Instituciones financieras y bancos de inversión, ONG y organizaciones de la sociedad civil]
 
-  - title: Dirección e investigadores asociados
-    intro: Hemispheric Strategies Group está dirigido por la Dra. Puerta Riera y colabora con una red de académicos independientes según la experticia que requiera cada proyecto.
+  - title: Dirección e investigadoras asociadas
+    intro: Hemispheric Strategies Group está dirigido por la Dra. Puerta Riera y colabora con una red de académicas independientes según la experticia que requiera cada proyecto.
     kind: team
     tint: true
 
