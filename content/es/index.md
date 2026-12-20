@@ -53,7 +53,7 @@ sections:
     items:
       - title: Experiencia en asesoría
         icon: briefcase
-        text: Un documento técnico para Oxford Analytica sobre la influencia iliberal de Rusia y China en América Latina.
+        text: Un documento técnico de 2023 para Oxford Analytica sobre las operaciones de influencia mediática de Rusia y China en América Latina.
       - title: Investigación arbitrada
         icon: book
         text: Trabajos publicados en *Democratization*, el *Journal of Illiberalism Studies* y obras colectivas, entre otros.

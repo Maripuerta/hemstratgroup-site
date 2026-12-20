@@ -7,9 +7,11 @@ sections:
     kind: records
     icon: briefcase
     items:
-      - title: Oxford Analytica
-        venue: Documento técnico (white paper)
-        text: "Documento técnico sobre la influencia iliberal de Rusia y China en América Latina, elaborado para la firma global de asesoría estratégica y análisis geopolítico."
+      - title: Operaciones de influencia mediática de Rusia y China en América Latina
+        authors: Maria I. Puerta Riera
+        venue: Documento técnico (white paper) elaborado para Oxford Analytica
+        year: 2023
+        text: Cómo el aparato de desinformación de Rusia y el poder financiero de China avanzan al ritmo de la erosión democrática en la región.
       - title: Monitor del retroceso democrático en América Latina
         link: https://maripuerta.com/Tracker/index.html
         venue: Tablero interactivo de datos

@@ -7,9 +7,11 @@ sections:
     kind: records
     icon: briefcase
     items:
-      - title: Oxford Analytica
-        venue: White paper
-        text: "Commissioned white paper on the illiberal influence of Russia and China in Latin America, for the global strategic advisory and geopolitical analysis firm."
+      - title: Russian and Chinese media influence operations in Latin America
+        authors: Maria I. Puerta Riera
+        venue: White paper prepared for Oxford Analytica
+        year: 2023
+        text: How Russia's disinformation apparatus and China's financial power advance in step with the erosion of democracy in the region.
       - title: Latin America Democratic Backsliding Tracker
         link: https://maripuerta.com/Tracker/index.html
         venue: Interactive data dashboard
