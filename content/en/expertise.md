@@ -29,7 +29,7 @@ sections:
     items:
       - title: Country focus
         icon: geo
-        text: Venezuela, Nicaragua, Cuba, Colombia and Mexico, with comparative work across Latin America, the United States, Turkey and Hungary.
+        text: Venezuela, Nicaragua, Cuba and Colombia, with comparative work across Latin America, the United States, Turkey and Hungary.
       - title: Democracy & governance
         icon: politics
         text: Democratic backsliding and resilience, populism, opposition strategies, elections, civil society and the closing of civic space.

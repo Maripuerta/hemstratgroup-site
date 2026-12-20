@@ -29,7 +29,7 @@ sections:
     items:
       - title: Países
         icon: geo
-        text: Venezuela, Nicaragua, Cuba, Colombia y México, con trabajo comparado en América Latina, Estados Unidos, Turquía y Hungría.
+        text: Venezuela, Nicaragua, Cuba y Colombia, con trabajo comparado en América Latina, Estados Unidos, Turquía y Hungría.
       - title: Democracia y gobernanza
         icon: politics
         text: Retroceso y resiliencia democrática, populismo, estrategias de la oposición, elecciones, sociedad civil y cierre del espacio cívico.

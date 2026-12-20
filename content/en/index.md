@@ -56,7 +56,7 @@ sections:
         text: Expert analysis contributed to Oxford Analytica, the global strategic advisory and geopolitical analysis firm.
       - title: Peer-reviewed research
         icon: book
-        text: Work published in *Democratization*, the *Journal of Illiberalism Studies* and the V-Dem working paper series, among others.
+        text: Work published in *Democratization*, the *Journal of Illiberalism Studies* and edited volumes, among others.
       - title: Public analysis & data
         icon: data
         text: Commentary for *The Guardian*, *Financial Times* and Latin American media, and public trackers of democratic backsliding.

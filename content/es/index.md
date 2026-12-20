@@ -56,7 +56,7 @@ sections:
         text: Análisis experto para Oxford Analytica, la firma global de asesoría estratégica y análisis geopolítico.
       - title: Investigación arbitrada
         icon: book
-        text: Trabajos publicados en *Democratization*, el *Journal of Illiberalism Studies* y la serie de documentos de trabajo de V-Dem, entre otros.
+        text: Trabajos publicados en *Democratization*, el *Journal of Illiberalism Studies* y obras colectivas, entre otros.
       - title: Análisis público y datos
         icon: data
         text: Comentarios para *The Guardian*, el *Financial Times* y medios latinoamericanos, y monitores públicos del retroceso democrático.

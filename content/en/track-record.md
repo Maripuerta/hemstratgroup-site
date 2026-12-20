@@ -41,11 +41,6 @@ sections:
         authors: Orçun Selçuk & Dilara Hekimci
         venue: Democratization
         year: 2020
-      - title: "Mexico: Political Change and Delegative Democracy"
-        link: https://v-dem.net/media/publications/users_working_paper_21.pdf
-        authors: Armando Chaguaceda
-        venue: V-Dem Users Working Paper Series, no. 21
-        year: 2019
       - title: "Financial Inclusion to Digital Finance Risks: A Commentary on Financial Crimes, Money Laundering, and Fraud"
         venue: In Financial Technologies and DeFi
       - title: "Instituciones y Estado en Venezuela: Crónicas de la crisis institucional"
