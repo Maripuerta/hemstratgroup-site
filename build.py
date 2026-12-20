@@ -208,8 +208,9 @@ def render_sections(sections, lang):
 
 
 # ---------------------------------------------------------------- layout
-def logo_svg():
-    return open(os.path.join(ROOT, 'assets', 'logo.svg'), encoding='utf-8').read()
+def logo_img(white=False):
+    f = 'logo-white.png' if white else 'logo.png'
+    return f'<img src="/assets/img/{f}" alt="{esc(SITE["name"])}" width="779" height="203">'
 
 
 def page_html(lang, slug, title, body, meta, alt_url):
@@ -239,22 +240,22 @@ def page_html(lang, slug, title, body, meta, alt_url):
 <title>{full_title}</title>
 <meta name="description" content="{desc}">
 <link rel="alternate" hreflang="{other}" href="{s["url"]}{alt_url}">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon.ico" sizes="any"><link rel="icon" href="/assets/favicon-64.png" type="image/png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v={V}">
-<meta property="og:title" content="{full_title}"><meta property="og:description" content="{desc}">
+<meta property="og:title" content="{full_title}"><meta property="og:description" content="{desc}"><meta property="og:type" content="website"><meta property="og:image" content="{s["url"]}/assets/img/share.jpg"><meta name="twitter:card" content="summary_large_image">
 </head>
 <body class="page-{slug}">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap top-in">
-<a class="brand" href="{url(lang, 'index')}" aria-label="{esc(s["name"])}">{logo_svg()}</a>
+<a class="brand" href="{url(lang, 'index')}" aria-label="{esc(s["name"])}">{logo_img()}</a>
 <button class="menu-btn" aria-expanded="false" aria-controls="nav">{T[lang]["menu"]}</button>
 <nav id="nav"><ul>{nav}</ul></nav>
 </div></header>
 <main id="main">{hero}{band}{body}</main>
 <footer class="foot"><div class="wrap foot-in">
-<div><p class="foot-name">{esc(s["name"])}</p><p>{esc(L["footer_tag"])}</p></div>
+<div><p class="foot-logo">{logo_img(white=True)}</p><p>{esc(L["footer_tag"])}</p></div>
 <div><p><a href="mailto:{s["email"]}">{s["email"]}</a></p><p>{esc(s["phone"])}</p><p>{esc(s["location"])}</p></div>
 <div class="foot-links">{social}<a href="{privacy}">{esc(L["privacy_label"])}</a></div>
 </div><p class="wrap copy">© {datetime.date.today().year} {esc(s["legal_name"])} · {T[lang]["rights"]}</p></footer>
@@ -270,7 +271,7 @@ def hero_html(h, lang):
     return (f'<section class="hero"><div class="wrap hero-in"><div>'
             f'<p class="kicker">{esc(h.get("kicker"))}</p><h1>{mdi(h["headline"])}</h1>'
             f'<p class="lede">{mdi(h.get("text"))}</p><div class="btns">{btns}</div></div>'
-            f'<div class="hero-art" aria-hidden="true">{open(os.path.join(ROOT, "assets", "hemisphere.svg"), encoding="utf-8").read()}</div>'
+            f'<div class="hero-art" aria-hidden="true"><img src="/assets/img/planet-mauve.png" alt="" width="640" height="640"></div>'
             f'</div></section>')
 
 
