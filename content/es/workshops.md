@@ -27,6 +27,6 @@ sections:
         text: Los tres poderes, las elecciones, el proceso legislativo, los partidos políticos y la influencia de los medios.
 
   - kind: cta
-    text: Inscríbase en el curso o consúltenos por un taller a la medida para su organización.
-    button: {label: Inscripción / consultas, link: "mailto:info@hemstratgroup.org?subject=Curso%20Fundamentos%20del%20gobierno%20de%20EE.%20UU."}
+    text: "Inscríbase en el curso, o escríbanos a [info@hemstratgroup.org](mailto:info@hemstratgroup.org) por un taller a la medida para su organización."
+    button: {label: Formulario de inscripción, link: "https://docs.google.com/forms/d/e/1FAIpQLSdnVu5k7WkxfdsBKAApJRZo1qW3ZGralquDGaZM0U7vj-UwdQ/viewform"}
 ---

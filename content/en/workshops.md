@@ -27,6 +27,6 @@ sections:
         text: The three branches, elections, legislation, political parties and the influence of the media.
 
   - kind: cta
-    text: Register for the course, or ask us about a custom workshop for your organization.
-    button: {label: Register / ask about the course, link: "mailto:info@hemstratgroup.org?subject=U.S.%20Government%20Basics%20course"}
+    text: "Register for the course, or ask us about a custom workshop for your organization at [info@hemstratgroup.org](mailto:info@hemstratgroup.org)."
+    button: {label: Course registration form, link: "https://docs.google.com/forms/d/e/1FAIpQLSdnVu5k7WkxfdsBKAApJRZo1qW3ZGralquDGaZM0U7vj-UwdQ/viewform"}
 ---
