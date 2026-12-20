@@ -1,0 +1,57 @@
+# Builds the site and uploads it to the hosting account by encrypted FTP.
+# Needs repository secrets: FTP_SERVER, FTP_USERNAME, FTP_PASSWORD
+# and optionally FTP_DIR (default "./", the folder the FTP account opens in).
+# Runs after every change on the main branch, and by hand: Actions -> "Upload site to hosting" -> Run workflow.
+name: Upload site to hosting
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: upload-to-hosting
+  cancel-in-progress: true
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Build the site
+        run: |
+          pip install -r requirements.txt
+          python3 build.py
+
+      - name: Install lftp
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+
+      - name: Upload to hosting
+        env:
+          HAS_FTP: ${{ secrets.FTP_SERVER != '' && 'yes' || 'no' }}
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_DIR: ${{ secrets.FTP_DIR }}
+        run: |
+          if [ "$HAS_FTP" != "yes" ]; then
+            echo "::notice::FTP secrets are not set yet, so the site was built but not uploaded."
+            exit 0
+          fi
+          DIR="${FTP_DIR:-./}"
+          # mirror -R only adds or updates files; it never deletes anything on the server.
+          lftp -u "$FTP_USERNAME" --env-password "$FTP_SERVER" -e "
+            set ftp:ssl-force true;
+            set ftp:ssl-protect-data true;
+            set ftp:passive-mode true;
+            set net:timeout 30;
+            set net:max-retries 5;
+            set net:reconnect-interval-base 5;
+            mirror -R --only-newer --parallel=3 --verbose=1 ./site/ $DIR;
+            quit"

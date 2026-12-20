@@ -1,0 +1,57 @@
+# General settings for the whole site  /  Datos generales del sitio
+name: Hemispheric Strategies Group
+legal_name: Hemispheric Strategies Group LLC
+url: https://hemstratgroup.org
+email: info@hemstratgroup.org
+phone: (407) 801-2396
+location: Kindred, FL 34744
+
+social:
+  - label: LinkedIn
+    link: https://www.linkedin.com/company/104225490/
+  - label: X
+    link: https://x.com/HemStratGroup
+  - label: Facebook
+    link: https://www.facebook.com/hemstratgroup
+
+lang:
+  en:
+    description: Independent analysis and strategic guidance on Latin American political, economic and geopolitical affairs.
+    footer_tag: Political, economic and geopolitical analysis of Latin America.
+    privacy_label: Privacy
+    menu:
+      - {label: About, slug: about}
+      - {label: Expertise, slug: expertise}
+      - {label: Services, slug: services}
+      - {label: Track Record, slug: track-record}
+      - {label: Workshops, slug: workshops}
+      - {label: Insights, slug: insights}
+      - {label: Contact, slug: contact}
+  es:
+    description: Análisis independiente y orientación estratégica sobre la política, la economía y la geopolítica de América Latina.
+    footer_tag: Análisis político, económico y geopolítico de América Latina.
+    privacy_label: Privacidad
+    menu:
+      - {label: Nosotros, slug: about}
+      - {label: Especialidades, slug: expertise}
+      - {label: Servicios, slug: services}
+      - {label: Trayectoria, slug: track-record}
+      - {label: Talleres, slug: workshops}
+      - {label: Análisis, slug: insights}
+      - {label: Contacto, slug: contact}
+
+# Old addresses from the previous site → new addresses
+redirects:
+  /en/blog: /en/insights/
+  /es/blog: /es/insights/
+  /en/5981193: /en/
+  /en/5981196: /en/about/
+  /en/5981199: /en/expertise/
+  /en/5983074: /en/services/
+  /en/15218076: /en/workshops/
+  /en/6077129: /en/insights/
+  /en/5981205: /en/contact/
+  /en/5981211: /en/privacy/
+  /6077199: /en/insights/
+  /privacy: /en/privacy/
+  /legal-notice: /en/privacy/

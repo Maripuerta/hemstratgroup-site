@@ -1,0 +1,78 @@
+# The team. Add a photo by uploading it to assets/img/ and writing  photo: /assets/img/name.jpg
+people:
+  - name: Maria I. Puerta Riera
+    lead: true
+    link: https://maripuerta.com
+    photo: /assets/img/maria-puerta-riera.jpg
+    role_en: Founder & Principal
+    role_es: Fundadora y directora
+    bio_en: >
+      Political scientist with a PhD in Social Sciences. She teaches political science at Valencia College and
+      Colorado State University Global and is a Research Fellow at [GAPAC](https://www.gobiernoyanalisispolitico.org/equipo/mar%C3%ADa-puerta).
+      Former Associate Professor and Chair of Public Administration at Universidad de Carabobo (Venezuela).
+      Chair of the [LASA](https://lasaweb.org/en/sections/venezuelan-studies/) Section on Venezuelan Studies (2022–2024)
+      and Latinx Studies (2026–2028). Her work focuses on democracy and governance in Latin America — particularly
+      Venezuela, Nicaragua, Cuba and Colombia — democratic backsliding and autocratic cooperation.
+    bio_es: >
+      Politóloga, doctora en Ciencias Sociales. Enseña ciencia política en Valencia College y en Colorado State
+      University Global, y es investigadora asociada de [GAPAC](https://www.gobiernoyanalisispolitico.org/equipo/mar%C3%ADa-puerta).
+      Fue profesora asociada y jefa de la cátedra de Administración Pública en la Universidad de Carabobo (Venezuela).
+      Presidió la Sección de Estudios Venezolanos de [LASA](https://lasaweb.org/en/sections/venezuelan-studies/) (2022–2024)
+      y preside la de Estudios Latinx (2026–2028). Su trabajo se centra en la democracia y la gobernanza en América Latina
+      —en particular Venezuela, Nicaragua, Cuba y Colombia—, el retroceso democrático y la cooperación autocrática.
+
+  - name: Armando Chaguaceda
+    role_en: Research Associate
+    role_es: Investigador asociado
+    bio_en: >
+      Political scientist and historian (PhD in History and Regional Studies, Universidad Veracruzana). Researcher in
+      Government and Political Analysis; former professor at the University of Havana and later at El Colegio de Veracruz,
+      Universidad Veracruzana, Universidad Iberoamericana and the University of Guanajuato. Specialist in democratization
+      and de-democratization and in state–civil society relations in Latin America and Russia; compiler and co-author of
+      six books and some thirty academic articles.
+    bio_es: >
+      Politólogo e historiador (doctor en Historia y Estudios Regionales, Universidad Veracruzana). Investigador en
+      Gobierno y Análisis Político; fue profesor en la Universidad de La Habana y luego en El Colegio de Veracruz, la
+      Universidad Veracruzana, la Universidad Iberoamericana y la Universidad de Guanajuato. Especialista en procesos de
+      democratización y desdemocratización y en la relación Estado–sociedad civil en América Latina y Rusia; compilador
+      y coautor de seis libros y de unos treinta artículos académicos.
+
+  - name: Nevena Trajkov
+    role_en: Research Associate
+    role_es: Investigadora asociada
+    bio_en: >
+      Chair of Political Science and Assistant Professor at Jacksonville University. PhD in Political Science from
+      Florida International University, with MA degrees in Political Science and Business Administration, and
+      certifications from the ICPSR at the University of Michigan.
+    bio_es: >
+      Directora del Departamento de Ciencia Política y profesora en Jacksonville University. Doctora en Ciencia Política
+      por Florida International University, con maestrías en Ciencia Política y en Administración de Empresas, y
+      certificaciones del ICPSR de la Universidad de Michigan.
+
+  - name: Patty Zakaria
+    role_en: Research Associate
+    role_es: Investigadora asociada
+    bio_en: >
+      Associate Professor of Data Analytics at NFUC, with an academic career across Canada, the United States, Europe and
+      India. Her research covers anti-corruption, data-driven governance and public policy; recipient of the OECD 2018
+      Research Edge Award for her work on corruption tolerance, and consultant on anti-corruption frameworks, research
+      methodology, data analytics and program evaluation.
+    bio_es: >
+      Profesora asociada de Analítica de Datos en NFUC, con trayectoria académica en Canadá, Estados Unidos, Europa e
+      India. Investiga anticorrupción, gobernanza basada en datos y políticas públicas; recibió el OECD 2018 Research Edge
+      Award por su trabajo sobre la tolerancia a la corrupción y asesora en marcos anticorrupción, metodología, analítica
+      de datos y evaluación de programas.
+
+  - name: Dilara Hekimci
+    role_en: Research Associate
+    role_es: Investigadora asociada
+    bio_en: >
+      Lecturer at the University of Miami. PhD in Political Science from Florida International University (opposition
+      strategies against populism in Turkey and Hungary) and a second PhD from Bahçeşehir University (clientelism and
+      democracy in Argentina, Mexico and Brazil). Research on political parties, opposition, populism and democratic
+      erosion; published in *Democratization*, *Southeast European and Black Sea Studies* and *Democracy and Society*.
+    bio_es: >
+      Profesora en la Universidad de Miami. Doctora en Ciencia Política por Florida International University (estrategias
+      de la oposición frente al populismo en Turquía y Hungría) y doctora por la Universidad Bahçeşehir (clientelismo y
+      democracia en Argentina, México y Brasil). Investiga partidos políticos, oposición, populismo y erosión democrática;
+      ha publicado en *Democratization*, *Southeast European and Black Sea Studies* y *Democracy and Society*.
