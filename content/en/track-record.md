@@ -33,6 +33,11 @@ sections:
     tint: true
     icon: book
     items:
+      - title: "La diáspora venezolana y su incidencia asimétrica en la política exterior de Estados Unidos"
+        link: https://doi.org/10.24241/rcai.2026.144.3.93
+        authors: María Isabel Puerta Riera
+        venue: "Revista CIDOB d'Afers Internacionals 144: 93–118"
+        year: 2026
       - title: "Illiberal Narratives in Latin America: Russian and Allied Media as Vehicles of Autocratic Cooperation"
         link: https://www.illiberalism.org/illiberal-narratives-in-latin-america-russian-and-allied-media-as-vehicles-of-autocratic-cooperation/
         authors: Armando Chaguaceda, Johanna Cilano Pelaez & Maria Isabel Puerta

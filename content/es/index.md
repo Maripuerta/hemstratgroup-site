@@ -56,7 +56,7 @@ sections:
         text: Un documento técnico de 2023 para Oxford Analytica sobre las operaciones de influencia mediática de Rusia y China en América Latina.
       - title: Investigación arbitrada
         icon: book
-        text: Trabajos publicados en *Democratization*, el *Journal of Illiberalism Studies* y obras colectivas, entre otros.
+        text: Trabajos publicados en la *Revista CIDOB d'Afers Internacionals*, *Democratization*, el *Journal of Illiberalism Studies* y obras colectivas, entre otros.
       - title: Análisis público y datos
         icon: data
         text: Comentarios para *The Guardian*, el *Financial Times* y medios latinoamericanos, y monitores públicos del retroceso democrático.

@@ -56,7 +56,7 @@ sections:
         text: A 2023 white paper for Oxford Analytica on Russian and Chinese media influence operations in Latin America.
       - title: Peer-reviewed research
         icon: book
-        text: Work published in *Democratization*, the *Journal of Illiberalism Studies* and edited volumes, among others.
+        text: Work published in *Revista CIDOB d'Afers Internacionals*, *Democratization*, the *Journal of Illiberalism Studies* and edited volumes, among others.
       - title: Public analysis & data
         icon: data
         text: Commentary for *The Guardian*, *Financial Times* and Latin American media, and public trackers of democratic backsliding.
