@@ -53,7 +53,7 @@ sections:
     items:
       - title: Experiencia en asesoría
         icon: briefcase
-        text: Análisis experto para Oxford Analytica, la firma global de asesoría estratégica y análisis geopolítico.
+        text: Un documento técnico para Oxford Analytica sobre la influencia iliberal de Rusia y China en América Latina.
       - title: Investigación arbitrada
         icon: book
         text: Trabajos publicados en *Democratization*, el *Journal of Illiberalism Studies* y obras colectivas, entre otros.

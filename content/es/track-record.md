@@ -8,8 +8,8 @@ sections:
     icon: briefcase
     items:
       - title: Oxford Analytica
-        venue: Colaboradora experta en asuntos políticos de América Latina
-        text: Análisis para la firma global de asesoría estratégica y análisis geopolítico.
+        venue: Documento técnico (white paper)
+        text: "Documento técnico sobre la influencia iliberal de Rusia y China en América Latina, elaborado para la firma global de asesoría estratégica y análisis geopolítico."
       - title: Monitor del retroceso democrático en América Latina
         link: https://maripuerta.com/Tracker/index.html
         venue: Tablero interactivo de datos

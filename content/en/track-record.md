@@ -8,8 +8,8 @@ sections:
     icon: briefcase
     items:
       - title: Oxford Analytica
-        venue: Expert contributor on Latin American political affairs
-        text: Analysis contributed to the global strategic advisory and geopolitical analysis firm.
+        venue: White paper
+        text: "Commissioned white paper on the illiberal influence of Russia and China in Latin America, for the global strategic advisory and geopolitical analysis firm."
       - title: Latin America Democratic Backsliding Tracker
         link: https://maripuerta.com/Tracker/index.html
         venue: Interactive data dashboard
