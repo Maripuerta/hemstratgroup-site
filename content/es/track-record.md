@@ -7,11 +7,9 @@ sections:
     kind: records
     icon: briefcase
     items:
-      - title: Operaciones de influencia mediática de Rusia y China en América Latina
-        authors: Maria I. Puerta Riera
-        venue: Documento técnico (white paper) elaborado para Oxford Analytica
+      - title: Oxford Analytica
+        venue: Análisis por encargo sobre la influencia de Rusia y China en América Latina
         year: 2023
-        text: Cómo el aparato de desinformación de Rusia y el poder financiero de China avanzan al ritmo de la erosión democrática en la región.
       - title: Monitor del retroceso democrático en América Latina
         link: https://maripuerta.com/Tracker/index.html
         venue: Tablero interactivo de datos

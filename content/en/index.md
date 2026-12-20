@@ -53,7 +53,7 @@ sections:
     items:
       - title: Advisory experience
         icon: briefcase
-        text: A 2023 white paper for Oxford Analytica on Russian and Chinese media influence operations in Latin America.
+        text: Commissioned analysis for Oxford Analytica on Russian and Chinese influence in Latin America.
       - title: Peer-reviewed research
         icon: book
         text: Work published in *Revista CIDOB d'Afers Internacionals*, *Democratization*, the *Journal of Illiberalism Studies* and edited volumes, among others.

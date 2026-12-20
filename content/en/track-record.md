@@ -7,11 +7,9 @@ sections:
     kind: records
     icon: briefcase
     items:
-      - title: Russian and Chinese media influence operations in Latin America
-        authors: Maria I. Puerta Riera
-        venue: White paper prepared for Oxford Analytica
+      - title: Oxford Analytica
+        venue: Commissioned analysis on Russian and Chinese influence in Latin America
         year: 2023
-        text: How Russia's disinformation apparatus and China's financial power advance in step with the erosion of democracy in the region.
       - title: Latin America Democratic Backsliding Tracker
         link: https://maripuerta.com/Tracker/index.html
         venue: Interactive data dashboard
